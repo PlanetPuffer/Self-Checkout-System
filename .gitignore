@@ -1,1 +1,10 @@
 /bin/
+.DS_Store
+.idea/
+.vs/
+bin/
+obj/
+dist/
+build/
+target/
+*.class
